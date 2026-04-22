@@ -1,0 +1,70 @@
+h1 {
+  font-weight: 700;
+  font-size: 30px;
+  line-height: 42px;
+}
+
+h2 {
+  font-weight: 700;
+  font-size: 30px;
+  line-height: 42px;
+}
+
+h3 {
+  font-weight: 700;
+  font-size: 30px;
+  line-height: 42px;
+}
+
+h6 {
+  font-size: 18px;
+  line-height: 24px;
+  font-weight: 700;
+}
+.main {
+  overflow: hidden;
+  padding-top: 122.58px;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+.button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 18px;
+  line-height: 24px;
+  font-weight: 700;
+  font-family: $mainFont;
+  cursor: pointer;
+  transition: 0.3s ease;
+  border-radius: 12px;
+  padding: 10px 30px;
+  &.primary {
+    background-color: $primary-light;
+    color: $white;
+    &:hover {
+      background-color: $main;
+      opacity: 1;
+    }
+  }
+  &.secondary {
+    background-color: $white;
+    color: $main;
+    &:hover {
+      background-color: $primary;
+      color: $white;
+      opacity: 1;
+    }
+  }
+  &.uniq {
+    background-color: rgba($main, 0.33);
+    color: $white;
+    padding: 10px 22px;
+    &:hover {
+      background-color: $main;
+      color: $white;
+      opacity: 1;
+    }
+  }
+}

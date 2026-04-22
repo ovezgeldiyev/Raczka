@@ -1,0 +1,26 @@
+@font-face {
+  font-family: "Netto DEMO";
+  src: url("NettoDEMO-Regular.woff2") format("woff2"),
+    url("NettoDEMO-Regular.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Netto DEMO";
+  src: url("NettoDEMO-Black.woff2") format("woff2"),
+    url("NettoDEMO-Black.woff") format("woff");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Netto DEMO";
+  src: url("NettoDEMO-Bold.woff2") format("woff2"),
+    url("NettoDEMO-Bold.woff") format("woff");
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}

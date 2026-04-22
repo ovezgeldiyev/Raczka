@@ -1,0 +1,176 @@
+// 1720px
+@include xxxxxxlg-xxxxxxxlg {
+  .auto__container {
+    max-width: 1580px;
+  }
+  // @include hero-xxxxxxlg-xxxxxxxlg;
+}
+// 1600px
+@include xxxxxlg-xxxxxxlg {
+  .auto__container {
+    max-width: 1450px;
+  }
+  h3 {
+    font-size: 25px;
+    line-height: 140%;
+  }
+  h6 {
+    font-size: 16px;
+    line-height: 22px;
+  }
+  body {
+    font-size: 16px;
+    line-height: 22px;
+  }
+  .main {
+    padding-top: 109.8px;
+  }
+  @include header-xxxxxlg-xxxxxxlg;
+  @include nav-xxxxxlg-xxxxxxlg;
+  @include profile-xxxxxlg-xxxxxxlg;
+  @include detail-xxxxxlg-xxxxxxlg;
+}
+// 1450px
+@include xxxxlg-xxxxxlg {
+  .auto__container {
+    max-width: 1350px;
+  }
+  // @include hero-xxxxlg-xxxxxlg;
+}
+// 1380px
+@include xxxlg-xxxxlg {
+  .auto__container {
+    max-width: 1280px;
+  }
+  .main {
+    padding-top: 87.56px;
+  }
+  .button {
+    font-size: 16px;
+    line-height: 22px;
+  }
+  @include header-xxxlg-xxxxlg;
+  @include nav-xxxlg-xxxxlg;
+  @include hero-xxxlg-xxxxlg;
+  @include testimonials-xxxlg-xxxxlg;
+  @include offer-xxxlg-xxxxlg;
+  @include services-xxxlg-xxxxlg;
+  @include team-xxxlg-xxxxlg;
+  @include jobs-xxxlg-xxxxlg;
+  @include profile-xxxlg-xxxxlg;
+  @include content-xxxlg-xxxxlg;
+  @include detail-xxxlg-xxxxlg;
+}
+// 1250px
+@include xlg-xxlg-extra {
+  @include hero-xlg-xxlg-extra;
+}
+// 1180px
+@include xlg-xxlg {
+  .auto__container {
+    padding: 0 30px;
+  }
+  h1,
+  h2 {
+    font-size: 25px;
+    line-height: 140%;
+  }
+  h3 {
+    font-size: 22px;
+  }
+  h6 {
+    font-size: 14px;
+    line-height: 20px;
+  }
+  body {
+    font-size: 14px;
+    line-height: 20px;
+  }
+  @include hero-xlg-xxlg;
+  @include testimonials-xlg-xxlg;
+  @include offer-xlg-xxlg;
+  @include services-xlg-xxlg;
+  @include team-xlg-xxlg;
+  @include jobs-xlg-xxlg;
+  @include profile-xlg-xxlg;
+  @include content-xlg-xxlg;
+  @include detail-xlg-xxlg;
+}
+// 1024px
+@include lg-xlg {
+  ::-webkit-scrollbar {
+    display: none;
+  }
+  .main {
+    padding-top: 73.67px;
+  }
+  @include header-lg-xlg;
+  @include nav-lg-xlg;
+  @include hero-lg-xlg;
+  @include services-lg-xlg;
+  @include content-lg-xlg;
+  @include footer-lg-xlg;
+}
+// 930px
+@include md-lg {
+  @include hero-md-lg;
+  @include testimonials-md-lg;
+  @include offer-md-lg;
+  @include services-md-lg;
+  @include team-md-lg;
+  @include jobs-md-lg;
+  @include profile-md-lg;
+  @include content-md-lg;
+  @include detail-md-lg;
+}
+// 750px
+@include sm-md {
+  .auto__container {
+    padding: 0 20px;
+  }
+  @include hero-sm-md;
+  @include offer-sm-md;
+  @include team-sm-md;
+  @include footer-sm-md;
+}
+// 650px
+@include sm-md-extra {
+  @include hero-sm-md-extra;
+  @include offer-sm-md-extra;
+  @include profile-sm-md-extra;
+  @include services-sm-md-extra;
+}
+// 540px
+@include xsm-sm {
+  .main {
+    padding-top: 65.34px;
+  }
+  h1,
+  h2 {
+    font-size: 22px;
+  }
+  h3 {
+    font-size: 20px;
+  }
+  @include header-xsm-sm;
+  @include nav-xsm-sm;
+  @include hero-xsm-sm;
+  @include testimonials-xsm-sm;
+  @include services-xsm-sm;
+  @include team-xsm-sm;
+  @include jobs-xsm-sm;
+  @include profile-xsm-sm;
+  @include content-xsm-sm;
+  @include detail-xsm-sm;
+  @include footer-xsm-sm;
+}
+// 440px
+@include xxsm-xsm {
+  @include hero-xxsm-xsm;
+  @include team-xxsm-xsm;
+  @include detail-xxsm-xsm;
+}
+// 390px
+@include xxxsm-xxsm {
+  // @include hero-xxxsm-xxsm;
+}

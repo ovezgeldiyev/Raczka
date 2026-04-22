@@ -1,0 +1,143 @@
+.jobs {
+  background-color: rgba($primary, 0.6);
+  margin-bottom: 170px;
+  color: $white;
+  position: relative;
+  &__inner {
+    position: relative;
+    padding: 48px 0 80px;
+    min-height: 600px;
+    &-foot {
+      position: absolute;
+      top: calc(100% + 25px);
+      width: 100%;
+      right: 0;
+      display: flex;
+      justify-content: flex-end;
+      .button {
+        width: 100%;
+        max-width: 232px;
+      }
+    }
+  }
+  &Content {
+    width: 48%;
+    max-width: 646px;
+    &__col {
+      margin-bottom: 35px;
+      &:last-child {
+        margin: 0;
+      }
+    }
+    h2 {
+      margin-bottom: 10px;
+    }
+  }
+  &Image {
+    width: 51%;
+    position: absolute;
+    top: 0;
+    right: 0;
+    height: 100%;
+    display: flex;
+    img {
+      @include fullImage;
+    }
+  }
+}
+// 1600px
+@mixin jobs-xxxxxlg-xxxxxxlg {
+  .jobs {
+  }
+}
+// 1380px
+@mixin jobs-xxxlg-xxxxlg {
+  .jobs {
+    margin-bottom: 150px;
+    &__inner {
+      padding: 40px 0 50px;
+    }
+    &Content {
+      &__col {
+        margin-bottom: 24px;
+      }
+    }
+  }
+}
+// 1250px
+@mixin jobs-xlg-xxlg-extra {
+  .jobs {
+  }
+}
+// 1180px
+@mixin jobs-xlg-xxlg {
+  .jobs {
+    margin-bottom: 120px;
+    &__inner {
+      padding: 30px 0 35px;
+      min-height: 400px;
+      &-foot {
+        top: calc(100% + 18px);
+        .button {
+          max-width: 217px;
+        }
+      }
+    }
+    &Content {
+      padding-right: 10px;
+      &__col {
+        margin-bottom: 16px;
+      }
+      h2 {
+        margin-bottom: 8px;
+      }
+    }
+  }
+}
+// 1024px
+@mixin jobs-lg-xlg {
+  .jobs {
+  }
+}
+// 930px
+@mixin jobs-md-lg {
+  .jobs {
+    margin-bottom: 100px;
+    &Image {
+      position: relative;
+      width: 100%;
+      padding-bottom: 60%;
+      img {
+        position: absolute;
+        top: 0;
+        left: 0;
+      }
+    }
+    &Content {
+      width: 100%;
+    }
+  }
+}
+// 750px
+@mixin jobs-sm-md {
+  .jobs {
+  }
+}
+// 650px
+@mixin jobs-sm-md-extra {
+  .jobs {
+  }
+}
+// 540px
+@mixin jobs-xsm-sm {
+  .jobs {
+    &Image {
+      padding-bottom: 82%;
+    }
+  }
+}
+// 440px
+@mixin jobs-xxsm-xsm {
+  .jobs {
+  }
+}

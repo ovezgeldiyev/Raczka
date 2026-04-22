@@ -1,0 +1,211 @@
+.profile {
+  padding-bottom: 316px;
+  &__inner {
+    &-row {
+      display: flex;
+      justify-content: space-between;
+    }
+    &-col {
+      width: calc(50% - 22px);
+      max-width: 784px;
+    }
+  }
+  &Item {
+    border-radius: 30px;
+    width: 100%;
+    margin-bottom: 40px;
+    padding: 16px 30px 35px 20px;
+    background-color: rgba($color: #d9d7d2, $alpha: 0.6);
+    display: flex;
+    justify-content: space-between;
+    min-height: 385px;
+    &.big {
+      min-height: 600px;
+    }
+    &.light {
+      background-color: rgba($color: #e8e7e4, $alpha: 0.6);
+    }
+    &.dark {
+      background-color: rgba($color: #807b6c, $alpha: 0.3);
+    }
+    &:last-child {
+      margin: 0;
+    }
+    &__avatar {
+      width: 232px;
+      height: 232px;
+      border-radius: 50%;
+      overflow: hidden;
+      display: flex;
+      margin-right: 24px;
+      background-color: #dddddd;
+      img {
+        @include fullImage;
+      }
+    }
+    &__content {
+      width: calc(100% - 256px);
+      padding-top: 20px;
+    }
+    h3 {
+      margin-bottom: 20px;
+    }
+    p {
+      margin-bottom: 20px;
+      &:last-child {
+        margin: 0;
+      }
+      b {
+        font-weight: 700;
+      }
+    }
+  }
+}
+// 1600px
+@mixin profile-xxxxxlg-xxxxxxlg {
+  .profile {
+    padding-bottom: 200px;
+  }
+}
+// 1380px
+@mixin profile-xxxlg-xxxxlg {
+  .profile {
+    padding-bottom: 150px;
+    &__inner {
+      &-col {
+        width: calc(50% - 14px);
+      }
+    }
+    &Item {
+      margin-bottom: 28px;
+      padding: 16px 20px 24px 20px;
+      min-height: 320px;
+      &.big {
+        min-height: 510px;
+      }
+      &__content {
+        padding-top: 10px;
+        width: calc(100% - 216px);
+      }
+      &__avatar {
+        width: 200px;
+        height: 200px;
+        margin-right: 16px;
+      }
+      h3 {
+        margin-bottom: 12px;
+      }
+      p {
+        margin-bottom: 12px;
+      }
+    }
+  }
+}
+// 1180px
+@mixin profile-xlg-xxlg {
+  .profile {
+    padding-bottom: 100px;
+    &__inner {
+      &-col {
+        width: calc(50% - 8px);
+      }
+    }
+    &Item {
+      border-radius: 20px;
+      margin-bottom: 16px;
+      &.big {
+        min-height: 490px;
+      }
+      &__content {
+        width: calc(100% - 165px);
+      }
+      &__avatar {
+        width: 150px;
+        height: 150px;
+      }
+    }
+  }
+}
+// 930px
+@mixin profile-md-lg {
+  .profile {
+    padding-bottom: 70px;
+    &__inner {
+      &-row {
+        flex-direction: column;
+      }
+      &-col {
+        width: 100%;
+        max-width: unset;
+        margin-bottom: 30px;
+        &:last-child {
+          margin: 0;
+        }
+      }
+    }
+    &Item {
+      margin-bottom: 30px;
+      min-height: unset !important;
+      &__avatar {
+        width: 200px;
+        height: 200px;
+        margin-right: 20px;
+      }
+      &__content {
+        width: calc(100% - 220px);
+        padding-top: 20px;
+      }
+    }
+  }
+}
+// 650px
+@mixin profile-sm-md-extra {
+  .profile {
+    padding-bottom: 50px;
+    &Item {
+      margin-bottom: 30px;
+      &__avatar {
+        width: 150px;
+        height: 150px;
+      }
+      &__content {
+        width: calc(100% - 170px);
+        padding-top: 10px;
+      }
+    }
+  }
+}
+// 540px
+@mixin profile-xsm-sm {
+  .profile {
+    padding-bottom: 40px;
+    &__inner {
+      &-col {
+        margin-bottom: 20px;
+      }
+    }
+    &Item {
+      margin-bottom: 20px;
+      flex-direction: column;
+      align-items: center;
+      padding: 20px 20px 24px 20px;
+      border-radius: 16px;
+      &__avatar {
+        width: 80%;
+        height: unset;
+        padding-bottom: 80%;
+        position: relative;
+        margin: 0 0 20px 0;
+        img {
+          position: absolute;
+          top: 0;
+          left: 0;
+        }
+      }
+      &__content {
+        width: 100%;
+        padding-top: 0;
+      }
+    }
+  }
+}
